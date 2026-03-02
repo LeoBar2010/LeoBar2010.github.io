@@ -1,0 +1,196 @@
+/* pour index.html */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+    font-family: "Georgia", serif;
+    color: blue;
+}
+
+.container {
+    padding: 60px 80px;
+    position: relative;
+}
+
+.main-title {
+    font-size: 72px;
+    font-weight: 300;
+    margin: 0 0 40px 0;
+}
+
+#main-title {
+   text-align: left;
+   letter-spacing: 2px;
+}
+
+.updated {
+    font-size: 48px;
+    font-weight: normal;
+    color: black;
+    margin-bottom: 80px;
+}
+
+.profile-image {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    width: 275px;
+    border: 2px solid black;
+}
+
+.repertoire-sections.two-columns {
+    display: flex;
+    justify-content: center;
+    gap: 180px;
+    margin-top: 120px;
+}
+
+.section h3 {
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.section ul {
+    list-style-type: disc;
+    padding-left: 40px;
+    font-size: 28px;
+}
+
+.section li {
+    margin-bottom: 15px;
+}
+
+.solo h3 a {
+    color: orange;
+    text-decoration: none;
+}
+
+.chamber h3 a {
+    color: red;
+    text-decoration: none;
+}
+
+
+/* Pour chamber.html */
+
+.chamber-page {
+    background-color: lightcyan;
+    font-family: Georgia, serif;
+    color: black;
+}
+
+.chamber-container {
+    position: relative;
+    padding: 60px 80px;
+}
+
+.chamber-title {
+    font-size: 72px;
+    color: blueviolet;
+    margin-bottom: 20px;
+}
+
+.chamber-selection {
+    font-size: 48px;
+    color: brown;
+    margin-bottom: 60px;
+}
+
+.chamber-image {
+    position: absolute;
+    top: 80px;
+    right: 100px;
+    width: 420px;
+}
+
+.chamber-content {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.column {
+    width: 45%;
+}
+
+.year {
+    font-size: 36px;
+    color: yellowgreen;
+    margin-top: 40px;
+}
+
+.column ul {
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.column li {
+    margin-bottom: 25px;
+}
+
+a {
+    color: black;
+}
+
+/* Pour solo.html */
+
+.solo-page {
+    background-color: lightcyan;
+    font-family: Georgia, serif;
+    color: black;
+}
+
+.solo-container {
+    position: relative;
+    padding: 60px 80px;
+}
+
+.solo-title {
+    font-size: 72px;
+    color: blueviolet;
+    margin-bottom: 20px;
+}
+
+.solo-selection {
+    font-size: 48px;
+    color: brown;
+    margin-bottom: 60px;
+}
+
+.solo-image {
+    position: absolute;
+    top: 80px;
+    right: 100px;
+    width: 420px;
+}
+
+.solo-content {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.column {
+    width: 30%;
+}
+
+.year {
+    font-size: 36px;
+    color: yellowgreen;
+    margin-top: 40px;
+}
+
+.column ul {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.column li {
+    margin-bottom: 20px;
+}
+
+a {
+    color: black;
+}
